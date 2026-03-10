@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "637891262586",
+    "project_id": "smartcvanalyzer",
+    "storage_bucket": "smartcvanalyzer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:637891262586:android:2f7a53d9187f555df0e3c3",
+        "android_client_info": {
+          "package_name": "com.example.smartcvanalyazer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjxDS20xSRTeSD1Qa3a4BgnRfYbYEixzE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
